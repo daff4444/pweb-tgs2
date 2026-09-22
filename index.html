@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SMAN 2 Kota Kediri</title>
+
+    <style>
+
+        .sambutan-container {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+}
+
+.foto-kepala {
+    width: 200px;
+    flex-shrink: 0;
+}
+
+.foto-kepala img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.sambutan-text {
+    flex: 1;
+}
+
+.sambutan-text h2 {
+    margin-bottom: 15px;
+}
+
+.sambutan-text p {
+    margin-bottom: 15px;
+}
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f7fb;
+            color: #333;
+        }
+
+        /* HEADER */
+
+        header {
+            background-color: #0875b9;
+            color: white;
+            padding: 20px 8%;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        header img {
+            width: 80px;
+            height: 80px;
+            object-fit: contain;
+        }
+
+        header h1 {
+            font-size: 28px;
+        }
+
+        header p {
+            margin-top: 5px;
+        }
+
+
+        /* NAVIGATION */
+
+        nav {
+            background-color: #064d7a;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 20px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ffd700;
+        }
+
+
+        /* MAIN */
+
+        main {
+            width: 85%;
+            max-width: 1100px;
+            margin: 40px auto;
+        }
+
+
+        /* HERO */
+
+        .hero {
+            background-image:
+                linear-gradient(
+                    rgba(0, 40, 80, 0.5),
+                    rgba(0, 40, 80, 0.5)
+                ),
+                url("https://files.smadakediri.sch.id/uploads/1766374259572-img_1766374259193.jpeg");
+
+            background-size: cover;
+            background-position: center;
+
+            height: 400px;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            text-align: center;
+            color: white;
+
+            border-radius: 15px;
+            margin-bottom: 40px;
+        }
+
+        .hero h2 {
+            font-size: 40px;
+        }
+
+
+        /* SECTION */
+
+        section {
+            background-color: white;
+            padding: 30px;
+            margin-bottom: 30px;
+            border-radius: 10px;
+
+            box-shadow:
+                0 3px 10px rgba(0, 0, 0, 0.08);
+        }
+
+        section h2 {
+            color: #0875b9;
+            margin-bottom: 15px;
+        }
+
+        section p {
+            line-height: 1.8;
+            text-align: justify;
+        }
+
+
+        /* VISI MISI */
+
+        ul {
+            margin-left: 25px;
+            line-height: 1.8;
+        }
+
+
+        /* FOOTER */
+
+        footer {
+            background-color: #064d7a;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 50px;
+        }
+
+
+        /* RESPONSIVE */
+
+        @media (max-width: 600px) {
+
+            header {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            nav a {
+                display: block;
+                margin: 10px;
+            }
+
+            .hero h2 {
+                font-size: 28px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- HEADER -->
+
+    <header>
+
+        <img
+            src="https://files.smadakediri.sch.id/uploads/1768271402198-1768271402137-image.webp"
+            alt="Logo SMAN 2 Kota Kediri"
+        >
+
+        <div>
+
+            <h1>
+                SMAN 2 Kota Kediri
+            </h1>
+
+            <p>
+                Sekolah Menengah Atas Negeri 2 Kota Kediri
+            </p>
+
+        </div>
+
+    </header>
+
+
+    <!-- NAVIGATION -->
+
+    <nav>
+
+        <a href="index.html">
+            Home
+        </a>
+
+        <a href="jurusan.html">
+            Jurusan
+        </a>
+
+        <a href="kontak.html">
+            Kontak
+        </a>
+
+    </nav>
+
+
+    <main>
+
+
+        <!-- FOTO SEKOLAH -->
+
+        <div class="hero">
+
+            <h2>
+                VIVAT SMADA!
+            </h2>
+
+        </div>
+
+
+        <!-- SAMBUTAN KEPALA SEKOLAH -->
+
+<section>
+    <div class="sambutan-container">
+
+        <div class="foto-kepala">
+            <img src="https://files.smadakediri.sch.id/uploads/1778027084465-1778027084358-image.webp" alt="Kepala Sekolah SMAN 2 Kota Kediri">
+        </div>
+
+        <div class="sambutan-text">
+            <h2>Sambutan Kepala Sekolah</h2>
+
+            <p>
+                Selamat datang di website SMAN 2 Kota Kediri.
+                Semoga website ini dapat memberikan informasi mengenai
+                sekolah kepada siswa, orang tua, maupun masyarakat.
+            </p>
+
+            <p>
+                SMAN 2 Kota Kediri terus berusaha memberikan pendidikan
+                yang baik kepada peserta didik. Selain kegiatan pembelajaran,
+                siswa juga diberikan kesempatan untuk mengembangkan bakat,
+                minat, dan kemampuan yang dimiliki.
+            </p>
+
+            <p>
+                Kami berharap seluruh warga sekolah dapat bersama-sama
+                menciptakan lingkungan belajar yang nyaman, disiplin,
+                dan berprestasi.
+            </p>
+
+            <p><strong>VIVAT SMADA!</strong></p>
+        </div>
+
+    </div>
+</section>
+
+
+        <!-- VISI -->
+
+        <section>
+
+            <h2>
+                Visi
+            </h2>
+
+            <p>
+
+                <strong>
+                    "Terwujudnya peserta didik yang beriman,
+                    berkarakter, berbudaya, unggul, dan
+                    berwawasan lingkungan."
+                </strong>
+
+            </p>
+
+        </section>
+
+
+        <!-- MISI -->
+
+        <section>
+
+            <h2>
+                Misi
+            </h2>
+
+            <ul>
+
+                <li>
+                    Mewujudkan peserta didik yang beriman,
+                    bertaqwa terhadap Tuhan Yang Maha Esa,
+                    dan berakhlak mulia.
+                </li>
+
+                <li>
+                    Mewujudkan peserta didik yang mandiri,
+                    bernalar kritis, kreatif, bergotong royong,
+                    dan berkebinekaan global.
+                </li>
+
+                <li>
+                    Mewujudkan peserta didik yang disiplin,
+                    jujur, tanggung jawab, dan toleran.
+                </li>
+
+                <li>
+                    Mewujudkan peserta didik yang berprestasi
+                    sesuai bakat, minat, dan potensi.
+                </li>
+
+                <li>
+                    Mewujudkan peserta didik yang peduli
+                    terhadap lingkungan.
+                </li>
+
+            </ul>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            &copy; 2026 SMAN 2 Kota Kediri
+        </p>
+
+    </footer>
+
+
+</body>
+
+</html>

@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Kontak - SMAN 2 Kota Kediri</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f7fb;
+            color: #333;
+        }
+
+
+        /* HEADER */
+
+        header {
+            background-color: #0875b9;
+            color: white;
+            padding: 20px 8%;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        header img {
+            width: 80px;
+            height: 80px;
+            object-fit: contain;
+        }
+
+        header h1 {
+            font-size: 28px;
+        }
+
+        header p {
+            margin-top: 5px;
+        }
+
+
+        /* NAVIGATION */
+
+        nav {
+            background-color: #064d7a;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 20px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ffd700;
+        }
+
+
+        /* MAIN */
+
+        main {
+            width: 85%;
+            max-width: 1100px;
+            margin: 40px auto;
+        }
+
+        .contact-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+        }
+
+        .box {
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+
+            box-shadow:
+                0 3px 10px rgba(0, 0, 0, 0.08);
+        }
+
+        h2 {
+            color: #0875b9;
+            margin-bottom: 20px;
+        }
+
+
+        /* INFORMASI KONTAK */
+
+        .info {
+            margin-bottom: 20px;
+            line-height: 1.8;
+        }
+
+        .info strong {
+            color: #064d7a;
+        }
+
+
+        /* FORM */
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        input,
+        textarea {
+            width: 100%;
+            padding: 12px;
+
+            border: 1px solid #ccc;
+            border-radius: 7px;
+
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+        }
+
+        textarea {
+            height: 150px;
+            resize: vertical;
+        }
+
+        button {
+            padding: 13px;
+
+            border: none;
+            border-radius: 7px;
+
+            background-color: #0875b9;
+            color: white;
+
+            font-size: 16px;
+            font-weight: bold;
+
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #064d7a;
+        }
+
+
+        /* FOOTER */
+
+        footer {
+            background-color: #064d7a;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 50px;
+        }
+
+
+        /* RESPONSIVE */
+
+        @media (max-width: 700px) {
+
+            header {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            nav a {
+                display: block;
+                margin: 10px;
+            }
+
+            .contact-container {
+                grid-template-columns: 1fr;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- HEADER -->
+
+    <header>
+
+        <img
+            src="https://files.smadakediri.sch.id/uploads/1768271402198-1768271402137-image.webp"
+            alt="Logo SMAN 2 Kota Kediri"
+        >
+
+        <div>
+
+            <h1>
+                SMAN 2 Kota Kediri
+            </h1>
+
+            <p>
+                Sekolah Menengah Atas Negeri 2 Kota Kediri
+            </p>
+
+        </div>
+
+    </header>
+
+
+    <!-- NAVIGATION -->
+
+    <nav>
+
+        <a href="index.html">
+            Home
+        </a>
+
+        <a href="jurusan.html">
+            Jurusan
+        </a>
+
+        <a href="kontak.html">
+            Kontak
+        </a>
+
+    </nav>
+
+
+    <main>
+
+
+        <div class="contact-container">
+
+
+            <!-- INFORMASI KONTAK -->
+
+            <div class="box">
+
+                <h2>
+                    Informasi Kontak
+                </h2>
+
+
+                <div class="info">
+
+                    <strong>
+                        Nama Sekolah
+                    </strong>
+
+                    <p>
+                        SMAN 2 Kota Kediri
+                    </p>
+
+                </div>
+
+
+                <div class="info">
+
+                    <strong>
+                        Alamat
+                    </strong>
+
+                    <p>
+                        Jl. Veteran No. 7,
+                        Bandar Lor, Kecamatan Mojoroto,
+                        Kota Kediri, Jawa Timur
+                    </p>
+
+                </div>
+
+
+                <div class="info">
+
+                    <strong>
+                        Telepon
+                    </strong>
+
+                    <p>
+                        (0354) 771121
+                    </p>
+
+                </div>
+
+
+                <div class="info">
+
+                    <strong>
+                        Website
+                    </strong>
+
+                    <p>
+                        smadakediri.sch.id
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- FORM KONTAK -->
+
+            <div class="box">
+
+                <h2>
+                    Form Kontak
+                </h2>
+
+
+                <form>
+
+                    <label for="nama">
+                        Nama
+                    </label>
+
+                    <input
+                        type="text"
+                        id="nama"
+                        name="nama"
+                        placeholder="Masukkan nama"
+                        required
+                    >
+
+
+                    <label for="email">
+                        Email
+                    </label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Masukkan email"
+                        required
+                    >
+
+
+                    <label for="pesan">
+                        Pesan
+                    </label>
+
+                    <textarea
+                        id="pesan"
+                        name="pesan"
+                        placeholder="Tuliskan pesan"
+                        required
+                    ></textarea>
+
+
+                    <button type="submit">
+                        Kirim Pesan
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            &copy; 2026 SMAN 2 Kota Kediri
+        </p>
+
+    </footer>
+
+
+</body>
+
+</html>
